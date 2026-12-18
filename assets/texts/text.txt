@@ -33,6 +33,7 @@
     <li><a target="_blank" rel="noopener" href="https://quickfiller.org/">Quick Filler (portuguese only)</a></li>
     <li><a target="_blank" rel="noopener" href="https://autoclipper.live">AutoClipper</a></li>
     <li><a target="_blank" rel="noopener" href="https://bestclaw.host/">BestClaw</a></li>
+    <li><a target="_blank" rel="noopener" href="https://nihey.github.io/herdr-sidebar/">Herdr Sidebar</a> — a project view for coding agents</li>
     <li><a target="_blank" rel="noopener" href="https://tinyworlds.nihey.org/">tinyworlds</a></li>
   </ul>
 </p>
