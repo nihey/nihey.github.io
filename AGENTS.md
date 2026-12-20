@@ -21,6 +21,7 @@ for NestJS, Next.js, shadcn and so on do not apply here.
 | `plugins/static-plugin.js` | Copies `static/*` unchanged to the root of `dist/` |
 | `static/` | Files that need stable URLs: `robots.txt`, `sitemap.xml`, `og-image.png` |
 | `static/goovalanche.html` | Standalone game support and privacy page. Keep the URL and #privacy anchor stable for both mobile stores and native clients. |
+| `static/fruit-match.html` | Fruit Match game help and privacy policy. Preserve #privacy for Android, iOS and both store listings. |
 | `static/app-ads.txt` | AdMob verification for both Goovalanche apps. Keep this public seller record at the domain root. |
 | `dist/` | Build output (git-ignored), deployed to `master` |
 
@@ -81,8 +82,8 @@ These are deliberate. Keep them when editing.
    their language with `class="javascript"` / `class="css"`. Importing
    `highlight.js` itself pulls in every language (+750 KB). The GitHub icon is
    an inline SVG; don't bring back Font Awesome (77 KB font for one icon).
-7. **`robots.txt` and `sitemap.xml` live in `static/`.** The sitemap has a
-   single URL; add entries if pages are ever added.
+7. **`robots.txt` and `sitemap.xml` live in `static/`.** Originally the sitemap had a
+   single URL. Include public support pages when added.
 
 ## Gotchas
 
