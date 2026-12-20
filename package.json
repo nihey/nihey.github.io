@@ -51,9 +51,18 @@
     "webpack-dev-server": "^3.11.0"
   },
   "overrides": {
-    "cross-spawn@6.0.5": "6.0.10",
-    "form-data@2.3.3": "2.5.5",
-    "json-schema@0.2.3": "0.4.0",
-    "loader-utils@1.2.3": "1.4.2"
+    "sockjs": {
+      "websocket-driver": "0.8.3"
+    },
+    "jsprim": {
+      "json-schema": "0.4.0"
+    },
+    "request": {
+      "form-data": "2.5.5"
+    },
+    "webpack-cli": {
+      "cross-spawn": "6.0.10",
+      "loader-utils": "1.4.2"
+    }
   }
 }
