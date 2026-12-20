@@ -21,6 +21,7 @@ for NestJS, Next.js, shadcn and so on do not apply here.
 | `plugins/static-plugin.js` | Copies `static/*` unchanged to the root of `dist/` |
 | `static/` | Files that need stable URLs: `robots.txt`, `sitemap.xml`, `og-image.png` |
 | `static/goovalanche.html` | Standalone game support and privacy page. Keep the URL and #privacy anchor stable for both mobile stores and native clients. |
+| `static/app-ads.txt` | AdMob verification for both Goovalanche apps. Keep this public seller record at the domain root. |
 | `dist/` | Build output (git-ignored), deployed to `master` |
 
 ## Commands
