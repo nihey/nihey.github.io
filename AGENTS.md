@@ -22,6 +22,7 @@ for NestJS, Next.js, shadcn and so on do not apply here.
 | `static/` | Files that need stable URLs: `robots.txt`, `sitemap.xml`, `og-image.png` |
 | `static/goovalanche.html` | Standalone game support and privacy page. Keep the URL and #privacy anchor stable for both mobile stores and native clients. |
 | `static/fruit-match.html` | Fruit Match help for six modes, language selection and the privacy policy. Preserve #privacy for Android, iOS and both store listings. |
+| `static/lob-star.html` | Help and privacy policy for Lob Star, Capypult, Swine Flew and Alpaca Parachute. Keep the URL and the #privacy anchor stable for the store listings. |
 | `static/app-ads.txt` | AdMob verification for both Goovalanche apps. Keep this public seller record at the domain root. |
 | `dist/` | Build output (git-ignored), deployed to `master` |
 
