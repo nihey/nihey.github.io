@@ -25,6 +25,7 @@ for NestJS, Next.js, shadcn and so on do not apply here.
 | `static/lob-star.html` | Help and privacy policy for Lob Star, Capypult, Swine Flew and Alpaca Parachute. Keep the URL and the #privacy anchor stable for the store listings. |
 | `static/chupacoop.html`, `static/grave-concern.html` | Standalone game help and privacy in English and Brazilian Portuguese. Keep `#support` and `#privacy` stable for App Store Connect. Keep the pages free of analytics and external resources. |
 | `static/siren-run-3d.html` | Game help, purchase restoration and privacy notice. Preserve #support and #privacy for both stores. |
+| `static/arcade-parkour.html` | Support and privacy for Last Car Up and Fold for Your Life. Keep #support and #privacy stable and the page free of scripts. |
 | `static/app-ads.txt` | AdMob verification for the games with ads, among them Goovalanche and the Lob Star editions. Keep this public seller record at the domain root. |
 | `dist/` | Build output (git-ignored), deployed to `master` |
 
